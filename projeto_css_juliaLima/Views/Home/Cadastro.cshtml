@@ -1,0 +1,22 @@
+﻿
+@{
+    ViewData["Title"] = "Cadastro";
+}
+
+<h1>Cadastre seu carro:</h1>
+
+
+<div>
+    <form method="post" asp-action="Cadastro">
+        <label>Modelo: </label>
+        <input type="text" name="modelo" />
+        <label>Marca: </label>
+        <input type="text" name="marca" />
+        <label>Ano: </label>
+        <input type="number" name="ano" />
+        <label>Preco: </label>
+        <input type="number" name="preco" />
+        <button action="submit">Enviar</button>
+    </form>
+</div>
+<p>@ViewData["Message"]</p>
